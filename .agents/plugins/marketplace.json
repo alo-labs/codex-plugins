@@ -9,9 +9,9 @@
       "source": {
         "source": "url",
         "url": "https://github.com/alo-exp/sidekick.git",
-        "ref": "ecafbe55f92ddaed8419778de9b959a25560dae5"
+        "ref": "0a564a476c0370df32d51701fd1c75cc810d290d"
       },
-      "version": "0.6.0",
+      "version": "0.6.2",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"

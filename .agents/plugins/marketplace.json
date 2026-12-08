@@ -9,7 +9,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/alo-exp/sidekick.git",
-        "ref": "c423df926741fbb889411c38f38eb360a84d41a8"
+        "ref": "63fe48d621baf2aee03907340e52de4d45b137b4"
       },
       "version": "0.7.1",
       "policy": {
